@@ -1,64 +1,278 @@
-<!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
-<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-<link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
-  <title>Irfan Portfolio</title>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Irfan — Built Live</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Caveat:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="in hd">
+        <div class="who">
+          <b>Muhammad Irfan</b><span class="roll" id="roll"><span>Tech Enthusiast</span></span>
+        </div>
+        <nav id="nav">
+          <a href="#home" class="on">Home</a><a href="#work">Work</a><a href="#about">About</a
+          ><a href="#contact">Contact</a>
+        </nav>
+        <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      </div>
+    </header>
 
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  body, html {
-    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    /* ===== HIASAN BARU: DOT GRID BACKGROUND ===== */
-    background-image: radial-gradient(#d3d3d3 1px, transparent 0);
-    background-size: 20px 20px;
-    background-color: #e5e5e5; /* Jaga warna dasar yang sudah ada */
-    width: 100%;
-  overflow-x: hidden;
-  }
+    <section class="hero" id="home" data-sec="hero">
+      <div class="in">
+        <div class="hgrid">
+          <div>
+            <p class="lead" data-b="type" id="lead">
+              Full stack web developer. I build tools people use at work.
+            </p>
+            <div class="meta" data-b="type" id="meta">Now at PT Amerta Indah Otsuka</div>
+            <div class="ctas">
+              <a class="btn" href="#work" data-b="paint" id="b1">See work</a>
+              <a class="btn o" href="#contact" data-b="paint" id="b2">Contact</a>
+            </div>
+          </div>
+          <div class="tilt">
+            <div class="stack" id="stack" role="button" tabindex="0" aria-label="Shuffle photos">
+              <figure class="print" data-b="stick" id="photo3">
+                <img
+                  src="assets/img/photo3.jpg"
+                  alt="Irfan with a camera and a backpack on a rocky trail on Mount Merbabu, under a clear blue sky"
+                /><span class="peak" aria-label="Mount Merbabu, 3,145 metres above sea level"
+                  ><img src="assets/icons/summit.svg" alt="" width="24" height="14" /><b>3,145</b
+                  ><small>mdpl</small></span
+                >
+                <figcaption>
+                  <span class="dymo t-green">On the trail, Merbabu</span><span class="hand">Jawa Tengah</span>
+                </figcaption>
+              </figure>
+              <figure class="print" data-b="stick" id="photo2">
+                <img
+                  src="assets/img/photo2.jpg"
+                  alt="Irfan standing in golden grass at sunrise on Mount Prau, with mountain peaks above the clouds behind him"
+                /><span class="peak" aria-label="Mount Prau, 2,565 metres above sea level"
+                  ><img src="assets/icons/summit.svg" alt="" width="24" height="14" /><b>2,565</b
+                  ><small>mdpl</small></span
+                >
+                <figcaption>
+                  <span class="dymo t-red">Sunrise at Prau</span><span class="hand">Jawa Tengah</span>
+                </figcaption>
+              </figure>
+              <figure class="print" data-b="stick" id="photo">
+                <img
+                  src="assets/img/photo.jpg"
+                  alt="Muhammad Irfan smiling in a black jacket at Bromo, with the volcanic valley behind him"
+                /><span class="peak" aria-label="Mount Bromo, 2,329 metres above sea level"
+                  ><img src="assets/icons/summit.svg" alt="" width="24" height="14" /><b>2,329</b
+                  ><small>mdpl</small></span
+                >
+                <figcaption>
+                  <span class="dymo t-black">M. Irfan at Bromo</span><span class="hand">Jawa Timur</span>
+                </figcaption>
+              </figure>
+            </div>
+            <p class="shuffle">Tap the photos</p>
+            <p class="hello" aria-hidden="true">
+              hi, that's me<img class="arrow" src="assets/icons/arrow.svg" alt="" /><small
+                >tap to flip through</small
+              >
+            </p>
+          </div>
+        </div>
+        <h1 class="name x" aria-label="Irfan">
+          <span data-b="drop">I</span><span data-b="drop">R</span><span data-b="drop">F</span
+          ><span data-b="drop">A</span><span data-b="drop">N</span>
+        </h1>
+      </div>
+    </section>
 
-  /* Default: matikan efek 3D */
-/* HANYA untuk device tanpa hover (mobile & tablet touch) */
-@media (hover: none) and (pointer: coarse) {
-  .hover-3d {
-    transform: none !important;
-    perspective: none !important;
-  }
+    <section class="band" id="work" data-sec="work">
+      <div class="in marks">
+        <div class="kick cb"><span>Selected work</span></div>
+        <h2 class="x" data-b="type" id="wh">Work</h2>
+        <article class="feat" data-b="drop" id="feat">
+          <div class="fbody">
+            <p class="ftag">Internship · Aug 2026 – now</p>
+            <h3 class="x" data-b="type" id="fh">Tools for the factory floor</h3>
+            <p class="fco">PT Amerta Indah Otsuka</p>
+            <ul class="fl">
+              <li data-b="drop">
+                <b>One ticket system for the whole floor</b
+                ><span>Requests get approved, assigned and tracked in one place</span>
+              </li>
+              <li data-b="drop">
+                <b>No more checking SAP by hand</b
+                ><span>Data syncs on its own and verifies itself when the numbers match</span>
+              </li>
+              <li data-b="drop">
+                <b>From WhatsApp to email</b
+                ><span>Production reports with a preview, CC and full history</span>
+              </li>
+              <li data-b="drop">
+                <b>Any lot, traced end to end</b
+                ><span>One raw-material lot followed to every finished product</span>
+              </li>
+            </ul>
+            <div class="lines" data-b="drop" id="flines">
+              <p>My apps record the production data of</p>
+              <div class="lns">
+                <span class="ln"><b>Pocari Sweat</b><em>can</em></span
+                ><span class="ln"><b>Pocari Sweat</b><em>PET bottle</em></span
+                ><span class="ln"><b>Pocari Sweat</b><em>sachet</em></span
+                ><span class="ln"><b>Fibe Mini</b></span
+                ><span class="ln"><b>Oronamin C</b></span>
+              </div>
+            </div>
+            <figure
+              class="sysmap"
+              data-b="drop"
+              id="sysmap"
+              aria-label="Diagram: SAP data flows into 10 production apps, which produce tickets, email reports and dashboards"
+            >
+              <svg id="smsvg" aria-hidden="true"></svg>
+            </figure>
+          </div>
+          <div class="fside">
+            <div class="big10">
+              <b class="x" data-b="count" data-n="10" id="fnum">10</b><span>production apps</span>
+            </div>
+            <div>
+              <div class="fs">
+                <b data-b="count" data-n="17">17</b><span>apps share one ticket system</span>
+              </div>
+              <div class="fs">
+                <b data-b="count" data-n="7">7</b><span>lines moved to email reports</span>
+              </div>
+              <div class="fs"><b>15 min</b><span>between automatic SAP syncs</span></div>
+            </div>
+          </div>
+        </article>
+        <div class="work" id="wl">
+          <span class="rule" data-b="rule"></span>
+          <a href="#work" data-p="#0e5e4a"
+            ><h3 class="x" data-b="type">Hajj booking</h3>
+            <span class="sub"><b>PT Amansa</b> PHP, MySQL</span></a
+          >
+          <span class="rule" data-b="rule"></span>
+          <a href="#work" data-p="#ff6a1a"
+            ><h3 class="x" data-b="type">Hotel booking</h3>
+            <span class="sub"><b>CV Sinergi Cita Digital</b> React, Node.js</span></a
+          >
+          <span class="rule" data-b="rule"></span>
+          <a href="#work" data-p="#8a2be2"
+            ><h3 class="x" data-b="type">Campus complaints</h3>
+            <span class="sub"><b>Universitas Ahmad Dahlan</b> Web app</span></a
+          >
+          <span class="rule" data-b="rule"></span>
+          <a href="#work" data-p="#ff4fa3"
+            ><h3 class="x" data-b="type">Chew App</h3>
+            <span class="sub"><b>Design project</b> UI design</span></a
+          >
+          <span class="rule" data-b="rule"></span>
+        </div>
+      </div>
+    </section>
 
-  .hover-3d * {
-    transform: none !important;
-  }
-}
+    <section class="band" id="about" data-sec="about">
+      <div class="in marks">
+        <div class="kick cb"><span>About</span></div>
+        <p class="state" data-b="type" id="state">
+          Informatics graduate from UAD. I've shipped booking sites, a Hajj platform and factory tools.
+        </p>
+      </div>
+    </section>
 
+    <div class="prev" id="prev">
+      <div class="w"><i class="a"></i><i></i><i class="b"></i><i></i><i class="short"></i></div>
+    </div>
 
-</style>
+    <section class="band xp" id="xp" data-sec="xp">
+      <div class="in">
+        <div class="kick"><span>Experience</span></div>
+        <table class="tbl">
+          <tbody>
+            <tr data-b="drop">
+              <td>Now</td>
+              <td>Web Developer Intern<small>PT Amerta Indah Otsuka</small></td>
+            </tr>
+            <tr data-b="drop">
+              <td>Before</td>
+              <td>Web Developer<small>PT Amansa</small></td>
+            </tr>
+            <tr data-b="drop">
+              <td>Before</td>
+              <td>Web Developer Intern<small>CV Sinergi Cita Digital</small></td>
+            </tr>
+            <tr data-b="drop">
+              <td>2025</td>
+              <td>S1 Informatics Engineering<small>Universitas Ahmad Dahlan</small></td>
+            </tr>
+            <tr data-b="drop">
+              <td>Cert</td>
+              <td>Junior Web Developer<small>BNSP</small></td>
+            </tr>
+            <tr data-b="drop">
+              <td>Award</td>
+              <td>First place, web development<small>Parmatika</small></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
 
-  <!-- Tailwind CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-</head>
-<body class="bg-[#e5e5e5] text-slate-900 font-sans">
+    <section class="band" id="skills" data-sec="skills">
+      <div class="in marks">
+        <div class="kick cb"><span>Toolbox</span></div>
+        <p class="ailine" data-b="type" id="ailine">
+          I work fast with AI and use it efficiently. Every line still gets my review and testing.
+        </p>
+        <div class="wall" id="wall"></div>
+      </div>
+    </section>
 
-  <!-- Navbar -->
-  <div id="navbar-root"></div>
+    <section class="band ct" id="contact" data-sec="contact">
+      <div class="in">
+        <div class="kick"><span>Contact</span><span id="clock">--.-- WIB</span></div>
+        <h2 class="big x" data-b="type" id="hi">Say hi</h2>
+        <div class="mail">
+          <a href="mailto:irfanaryabissn@gmail.com" data-b="type" id="mail">irfanaryabissn@gmail.com</a
+          ><button class="copy" id="copy" type="button" data-b="paint">Copy email</button
+          ><a
+            class="copy cv"
+            href="assets/docs/CV_Muhammad_Irfan_Arya_Syahputra.pdf"
+            download
+            target="_blank"
+            rel="noopener"
+            data-b="paint"
+            id="cvdl"
+            ><span class="dl" aria-hidden="true"></span>Download CV</a
+          >
+        </div>
+        <div class="links">
+          <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/mirfanaryaa/">mirfanaryaa</a></div>
+          <div><span>Instagram</span><a href="https://www.instagram.com/mirfanaryaa">@mirfanaryaa</a></div>
+          <div><span>Credits</span><b>Built by Irfan with 4 AI cursors</b></div>
+        </div>
+        <div class="foot"><span>© 2026 Muhammad Irfan</span><a href="#home">Back to top</a></div>
+      </div>
+    </section>
 
-  
+    <div id="layer"></div>
+    <div class="status" role="status">
+      <span class="dots"
+        ><i class="c-pink"></i><i class="c-yel"></i><i class="c-ora"></i><i class="c-mint"></i></span
+      ><span class="txt" id="stxt">4 AI agents are building this page</span
+      ><button id="hbtn" class="ghost" type="button" hidden>Hide cursors</button
+      ><button id="sbtn" type="button">Skip</button>
+    </div>
 
-  <!-- Konten utama (pt-28 supaya tidak ketutup navbar fixed) -->
-  <main class="relative z-0 max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 xl:px-24
-  mt-[88px] sm:mt-[96px] md:mt-[112px] pb-20 space-y-32">
-    <div id="hero-root"></div>
-    <div id="techstack-root"></div>
-    <div id="about-root"></div>
-    <div id="projects-root"></div>
-    <div id="certification-root"></div>
-    <div id="skills-root"></div>
-    <div id="contact-root"></div>
-  </main>
-
-  <!-- JS -->
-  <script src="js/main.js"></script>
-</body>
+    <script src="js/main.js"></script>
+  </body>
 </html>
